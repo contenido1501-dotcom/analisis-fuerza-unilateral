@@ -1,0 +1,15 @@
+DEMOSTRACIÓN — Gamarra Daniel
+=============================
+Los valores de datos_gamarra_daniel.json son SIMULADOS (de ejemplo) para
+mostrar el funcionamiento del análisis; NO corresponden a una evaluación real.
+
+Contenido generado:
+  - informe_gamarra_daniel.md   : informe completo (1RM, LSI, F-V, tonelaje, alertas)
+  - grafico_perfil_fv.png       : perfil F-V y potencia vs carga
+  - grafico_lsi.png             : LSI de todas las métricas con umbrales 90% / 85%
+  - grafico_resumen.png         : panel 2x2 resumen
+
+Para regenerar desde la carpeta analisis_fuerza_unilateral:
+  python analisis_fuerza_unilateral.py --json Gamarra_Daniel/datos_gamarra_daniel.json ^
+      --salida Gamarra_Daniel/informe_gamarra_daniel.md ^
+      --graficas-dir Gamarra_Daniel

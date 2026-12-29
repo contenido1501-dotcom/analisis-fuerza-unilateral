@@ -1,0 +1,47 @@
+{
+  "atleta": "Gamarra Daniel",
+  "fecha": "2026-12-27",
+  "gravedad": 9.81,
+  "masa_corporal_kg": 78.0,
+  "fraccion_peso_corporal": 0.0,
+  "formula_1rm": "epley",
+  "umbral_alerta_pct": 10.0,
+  "umbral_riesgo_pct": 15.0,
+  "pruebas_1rm": [
+    {
+      "prueba": "Sentadilla unilateral (1RM directa)",
+      "izquierda": {"carga_kg": 92, "repeticiones": 1},
+      "derecha": {"carga_kg": 104, "repeticiones": 1}
+    },
+    {
+      "prueba": "Prensa unilateral (5RM estimada)",
+      "izquierda": {"carga_kg": 82, "repeticiones": 5},
+      "derecha": {"carga_kg": 88, "repeticiones": 5}
+    }
+  ],
+  "perfil_fv": [
+    {"carga_kg": 20, "vmp_izq": 1.15, "vmp_der": 1.21},
+    {"carga_kg": 30, "vmp_izq": 1.01, "vmp_der": 1.09},
+    {"carga_kg": 40, "vmp_izq": 0.88, "vmp_der": 0.97},
+    {"carga_kg": 50, "vmp_izq": 0.75, "vmp_der": 0.85},
+    {"carga_kg": 60, "vmp_izq": 0.62, "vmp_der": 0.73},
+    {"carga_kg": 70, "vmp_izq": 0.50, "vmp_der": 0.62}
+  ],
+  "tonelaje": [
+    {
+      "sesion": "Sesión A", "ejercicio": "Zancada búlgara",
+      "series": 4, "repeticiones": 8,
+      "peso_izq_kg": 26, "peso_der_kg": 28
+    },
+    {
+      "sesion": "Sesión A", "ejercicio": "Peso muerto unilateral",
+      "series": 3, "repeticiones": 6,
+      "peso_izq_kg": 45, "peso_der_kg": 48
+    },
+    {
+      "sesion": "Sesión B", "ejercicio": "Prensa unilateral",
+      "series": 3, "repeticiones": 10,
+      "peso_izq_kg": 50, "peso_der_kg": 54
+    }
+  ]
+}

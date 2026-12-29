@@ -1,0 +1,41 @@
+{
+  "atleta": "Jugador de ejemplo",
+  "fecha": "2026-12-27",
+  "gravedad": 9.81,
+  "masa_corporal_kg": 75.0,
+  "fraccion_peso_corporal": 0.0,
+  "formula_1rm": "epley",
+  "umbral_alerta_pct": 10.0,
+  "umbral_riesgo_pct": 15.0,
+  "pruebas_1rm": [
+    {
+      "prueba": "Sentadilla unilateral (1RM directa)",
+      "izquierda": {"carga_kg": 88, "repeticiones": 1},
+      "derecha": {"carga_kg": 100, "repeticiones": 1}
+    },
+    {
+      "prueba": "Prensa unilateral (5RM estimada)",
+      "izquierda": {"carga_kg": 80, "repeticiones": 5},
+      "derecha": {"carga_kg": 88, "repeticiones": 5}
+    }
+  ],
+  "perfil_fv": [
+    {"carga_kg": 20, "vmp_izq": 1.13, "vmp_der": 1.20},
+    {"carga_kg": 30, "vmp_izq": 0.98, "vmp_der": 1.08},
+    {"carga_kg": 40, "vmp_izq": 0.86, "vmp_der": 0.95},
+    {"carga_kg": 50, "vmp_izq": 0.72, "vmp_der": 0.83},
+    {"carga_kg": 60, "vmp_izq": 0.58, "vmp_der": 0.71}
+  ],
+  "tonelaje": [
+    {
+      "sesion": "Sesión A", "ejercicio": "Zancada búlgara",
+      "series": 4, "repeticiones": 8,
+      "peso_izq_kg": 24, "peso_der_kg": 26
+    },
+    {
+      "sesion": "Sesión A", "ejercicio": "Peso muerto unilateral",
+      "series": 3, "repeticiones": 6,
+      "peso_izq_kg": 40, "peso_der_kg": 44
+    }
+  ]
+}

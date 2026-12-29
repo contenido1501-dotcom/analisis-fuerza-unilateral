@@ -1,0 +1,9 @@
+clave,valor
+atleta,Jugador de ejemplo
+fecha,2026-12-27
+gravedad,9.81
+masa_corporal_kg,75.0
+fraccion_peso_corporal,0.0
+formula_1rm,epley
+umbral_alerta_pct,10.0
+umbral_riesgo_pct,15.0
