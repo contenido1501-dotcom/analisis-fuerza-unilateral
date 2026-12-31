@@ -83,7 +83,7 @@ def _df(data: list[dict], columns: list[str]) -> pd.DataFrame:
 
 def _guardar_upload(upload) -> str:
     sufijo = Path(upload.name).suffix or ".mp4"
-    tmp = NamedTemporaryFile(delete=False, suffix=sufijo)
+    tmp = tempfile.NamedTemporaryFile(delete=False, suffix=sufijo)
     tmp.write(upload.getbuffer())
     tmp.close()
     return tmp.name
